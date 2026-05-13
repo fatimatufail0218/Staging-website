@@ -1,0 +1,104 @@
+@media screen and (max-width: 1400px){
+
+
+    .columns{
+        padding-top: 100px;
+        gap: 40px;
+        /* padding-left: 30px;
+        padding-right: 30px; */
+        flex-direction: row;
+    }
+
+    .background img{
+        height: 140vh;
+    }
+
+
+    .col1 h1{
+        font-size: 40px;
+        line-height: 68px;
+    }
+
+    .col1 p{
+        font-size: 17px;
+        line-height: 28px;
+    }
+
+    .col1 button{
+        padding: 18px 100px;
+        font-size: 17px;
+    }
+
+
+    .col2{
+        transform: scale(0.95);
+        transform-origin: top center;
+    }
+
+   
+
+    .page2 h2,
+    .innerpart2 h2,
+    .text h2{
+        font-size: 58px !important;
+        line-height: 66px !important;
+    }
+
+    
+
+    .page2,
+    .page3,
+    .page4{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+ 
+
+
+    .box1{
+        gap: 20px;
+        flex-direction: row;
+    }
+
+    .b1,
+    .b2,
+    .b3{
+        transform: scale(0.96);
+    }
+
+    /* section 3 */
+
+    .container1{
+        gap: 20px;
+        flex-direction: row;
+    }
+
+    .c2 img{
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+
+    /* section 4 */
+
+    .textimage{
+        gap: 20px;
+    }
+
+    .image1 img{
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+    }
+
+    .textimage{
+        flex-direction: row;
+    }
+
+    .b1 h2,
+    .b2 h2,
+    .b3 h2{
+        font-size: 20px;
+    }
+}

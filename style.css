@@ -1,0 +1,1589 @@
+*{
+    margin: 0px ;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Pathway Gothic One", sans-serif;
+}
+
+.home{
+    position: relative;
+    width: 100%;
+    min-height: 120vh;
+    overflow: hidden;
+    padding-top: 5vh;
+}
+
+.background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-color: #221B00 !important;
+}
+
+.background img{
+    image-orientation: center;
+    width :100%;
+    object-fit: cover !important;
+    height: 120vh;
+}
+
+.header-text p{
+    color: #fff;
+    background-color: #902A69;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 26px;
+    line-height: 34px;
+    font-weight: 600;
+    font-family: "Pathway Gothic One", sans-serif;
+    font-style: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.columns{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+    align-items: center;
+    /* padding: 0px 10px; */
+    padding-top: 130px;
+    flex: 1 1 auto !important;
+}
+
+.col1 h1{
+    font-size: 66px;
+    line-height: 79px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: "Pathway Gothic One", sans-serif;
+    padding-bottom: 15px;
+    letter-spacing: 1px;
+}
+.col1 p{
+    font-family: "Open Sans";
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 23px;
+    font-style: normal;
+    padding-bottom: 25px;
+}
+.col1 button{
+    padding: 20px 125px;
+    border-radius: 10px;
+    background-color: #1b1a1a;
+    border: #1b1a1a;
+    letter-spacing: 1px;
+    font-family: "Open Sans" sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.col1 button:hover{
+    background-color: black;
+}
+
+.col1{
+    width: 58%;
+}
+.col2{
+    width: 36%;
+    padding: 40px;
+    border-radius: 20px;
+    background-color: #231F11 !important;
+    height: 505px;
+}
+.col2 h3{
+    font-size: 38px;
+    line-height: 49px;
+    font-weight: 600;
+    font-family: "Pathway Gothic One", sans-serif;
+    text-transform: uppercase;
+    text-align: left;
+    padding-top: 0px !important;
+
+}
+
+.col2 p{
+    font-size: 18px;
+    line-height: 23px;
+    font-weight: 500;
+    padding: 5px 0 20px 0;
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+}
+
+.name input{
+    border-radius: 8px;
+    background-color: #1D1F20 !important;
+    padding: 15px;
+    text-align: left;
+    border: 1px solid gray !important;
+    width: 100%;
+}
+
+.name input:focus{
+    outline: none;
+}
+
+.inputbox{
+    display: flex;
+    align-items: center;
+    background: #1D1F20 !important;
+    padding: 15px;
+    border-radius: 8px;
+    gap: 5px;
+    border: 1px solid gray;
+    width: 100%;
+}
+
+.inputbox i{
+    color: rgb(75, 73, 73);
+    font-size: 18px;
+}
+
+.inputbox input{
+    border: transparent;
+    background:transparent;
+    text-align: left;
+}
+.inputbox input:focus{
+    outline: none;
+}
+
+.phone input{
+    border-radius: 8px;
+    padding: 15px;
+    border: 1px solid gray !important;
+    text-align: left;
+    width: 100%;
+    background: #1D1F20 !important;
+}
+.phone input:focus{
+    outline: none;
+}
+.col2 form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.col2 button{
+    padding: 23px 87px;
+    border-radius: 10px;
+    font-family: "Open Sans",sans-serif;
+    background-color: #902A69;
+    border: none;
+    font-size: 18px;
+
+}
+
+.col2 button:hover{
+    background-color: black;
+}
+
+
+/* ----------------------------Page 2------------------------------- */
+.page2 {
+    margin-top: none ;
+    background-color: #2B2200; 
+    width: 100%;               
+    padding-top: 90px;
+    padding-bottom: 90px;
+    height:auto;
+}
+/* .page2{
+    max-width: 1020px;
+    padding-top: 90px;
+    margin-left: 162px;
+    margin-right: 162px;
+    align-content: center;
+} */
+.innerpart {
+    max-width: 1020px; 
+    margin: 0 auto;    
+    padding: 0 20px;   
+}
+
+.page2  h2{
+    font-size: 66px;
+    text-align: center;
+    color: #81D9E8;
+    font-family: "Pathway Gothic One", sans-serif;
+    line-height: 73px;
+    text-transform: uppercase;
+    font-weight: 600;
+
+}
+.page2 p{
+    font-family: "Open Sans"  ;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 31px;
+    text-align: center;
+    color: #fff;
+    padding-bottom: 45px;
+    padding-top: 15px;
+}
+.boxes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box1{
+    display: flex;
+    gap: 30px;
+}
+.b1,
+.b2,
+.b3{
+    border-radius: 10px;
+    border: 1px solid #219EB4;
+    width:319px;
+    height: 171px;
+    background-color: #12535E;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    align-content: center;
+    padding-top: 15px;
+}
+.b1 h2,
+.b2 h2,
+.b3 h2{
+    border-radius: 50%;
+    border: 1px dashed white !important;
+    text-align: center;
+    width: 70px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #fff !important;
+    box-sizing: border-box;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: "Times New Roman";
+    padding: 10px;
+}
+.b1 div,
+.b2 div,
+.b3 div{
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    border-radius: 50%;
+    background-color:#902A69;
+}
+
+.b1 p,
+.b2 p,
+.b3 p {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: "Pathway Gothic One", sans-serif;
+}
+
+.innerpart{
+    max-width: 1100px; 
+    margin: 0 auto;    
+    padding: 0 20px;
+}
+
+.box2{
+    margin-top: 33px;
+    padding: 50px;
+    border: 1px solid #071f24;
+    width: 1011px;
+    height: 570px;
+    border-radius: 18px;
+    background-color: #231F11;
+}
+.box2 h3{
+    font-size: 18px;
+    text-align: center;
+    padding-top: 35px;
+    /* padding-bottom: 20px; */
+    font-family: "Open Sans";
+    font-weight: 500;
+}
+.box2 h2{
+    font-size: 38px;
+    /* padding-bottom: 20px; */
+    color: #fff ;
+}
+.box2 .ip{
+    border: 1px ;
+    margin-bottom: 15px;
+    width: 900px;
+    height: 70px;
+    border-radius: 13px;
+    text-align: left;
+    padding-left: 10px;
+    border-left:  4px solid #902A69;
+    border-top-left-radius: 10px solid #902A69;
+    border-bottom-left-radius: 10px solid #902A69;
+    background-color: #2B2200;
+    
+}
+
+
+.box2 p{
+    padding-top: 45px;
+    padding-left: 10px;
+}
+
+.box2 .i{
+    font-size: 25px;
+}
+
+.fa-solid{
+    color: #902A69 !important;
+}
+
+
+h2 #bottom{
+    padding-bottom: 60px;
+}
+hr{
+    margin-top: 30px;
+}
+
+
+
+/* ------------------------section 3--------------------- */
+
+.page3{
+    margin-top: none;
+    background-color: #231F11 !important; 
+    width: 100%;               
+    padding-top: 90px;
+    padding-bottom: 90px;
+    height:auto;
+}
+
+.innerpart2{
+    max-width: 1020px; 
+    margin: auto;    
+    padding: 17px;   
+}
+
+.innerpart2 h2{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size:66px ;
+    text-align: center;
+    font-weight:600 ;
+    line-height:73px;
+    color: #81D9E8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container1{
+    display: flex;
+    gap: 80px; 
+    width: 1012px;
+    height: 460px;
+    align-items: center;
+    
+}
+.c1 .ip{
+    border: 1px ;
+    margin-bottom: 15px;
+    width: 498px;
+    height: auto;
+    padding:20px;
+    border-radius: 13px;
+    text-align: left;
+    padding-left: 10px;
+    border-left:  4px solid #902A69;
+    border-top-left-radius: 10px solid #902A69;
+    border-bottom-left-radius: 10px solid #902A69;
+    background-color: #2B2200;
+}
+.c1 p{
+    /* padding-top: 45px; */
+    padding-left: 10px;
+}
+
+.c1 .i{
+    font-size: 25px;
+}
+
+
+.page3 p{
+    font-family: "Open Sans";
+    font-size: 18px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.c2 img{
+    border-radius: 20px;
+}
+
+.container2{
+    border: 1px solid #333739 !important;
+    background-color: #12535E;
+    border-radius: 20px;
+    height: 550px;
+    width: 1012px;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 60px;
+    padding-top: 56px;
+    margin-top: 0px;
+}
+
+.container2 h2{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 49px;
+    color: #fff;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+.paras .ip{
+    border: 1px ;
+    margin-bottom: 15px;
+    width: 900px;
+    height: 70px;
+    padding:20px;
+    border-radius: 13px;
+    text-align: left;
+    padding-left: 10px;
+    border-left:  4px solid #902A69;
+    border-top-left-radius: 10px solid #902A69;
+    border-bottom-left-radius: 10px solid #902A69;
+    background-color: #2B2200;
+}
+.paras p{
+    padding-left: 10px;
+}
+
+.paras .i{
+    font-size: 25px;
+}
+
+
+.container2 h3{
+    font-size: 18px;
+    font-family: "Open Sans";
+    font-weight: 500;
+    line-height: 23px;
+    text-align: center;
+    padding-left: 72px;
+    padding-right: 72px;
+    padding-top: 35px;
+}
+
+/* -----------------------section 4------------------------ */
+
+.page4{
+    height: auto;
+    width: 100%;
+    background-color: #12535E;
+    margin-top: none;
+    padding-bottom: 90px;
+    padding-top: 90px;
+}
+
+.case{
+    margin: 0 auto;
+    padding: 0 20px;
+    
+}
+
+.text{
+    text-align: center;
+    /* align-items: center; */
+    padding-bottom: 90px;    
+}
+
+.textimage{
+    display: flex;
+    gap: 100px;
+    /* align-items: center; */
+}
+
+.image1{
+    width: 45%;
+}
+
+.image1 img{
+    width:402px;
+    height: 567px;
+}
+
+.text1{
+    width:55%;
+}
+
+.text1 .ip{
+    
+    width: 100%;
+
+    font-family: "Open Sans";
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    
+}  
+.text1 p{
+    padding: 10px;
+}
+
+.text1 .i{
+    font-size: 25px;
+    padding-top: 10px;
+}
+
+
+
+.text1 h2{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size: 38px;
+    line-height: 49px;
+    font-weight: 600;
+    padding-bottom: 27px;
+    padding-left: 27px;
+}
+
+
+/* --------------------section 5------------------ */
+
+.page5{
+    background-color: #2B2200;   
+}
+
+.hash5{
+    display: flex;
+    gap: 30px;
+    padding: 110px 60px;
+
+}
+
+.amanda{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #303436 !important;
+    background-color: #3F0029;
+    border-radius: 25px;
+    padding: 65px 160px;
+    max-width: 1220px;
+    max-height: 527px;
+    
+}
+
+.name h2{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size: 66px ;
+    font-weight: 600;
+    line-height: 73px;
+    text-transform: uppercase;
+    color: #D7CFD1;
+    padding-top: 5px;
+    letter-spacing: 1px;
+}
+
+.name h3{
+    font-family: "Open Sans";
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #D7CFD1;
+    text-align: center;
+}
+
+.info{
+    padding: 2px 20px 35px 40px;
+    text-align: left;
+    max-width: 1220px;
+    max-height: 527px;
+    display: flex;
+    flex-direction: column;
+    
+
+}
+.info1 h2{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size: 66px ;
+    font-weight: 600;
+    line-height: 73px;
+    text-transform: uppercase;
+    color: #81D9E8;
+    padding-top: 5px;
+    letter-spacing: 1px;
+    padding-bottom: 15px;
+}
+
+.info1 p{
+    font-family: "Open Sans";
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #D7CFD1;
+    text-align: left;
+    padding-bottom: 24px;
+}
+
+.info2{
+    /* border: 1px solid #12535E !important; */
+    border-radius: 20px;
+    background-color: #12535E;
+    padding: 20px 110px 20px 20px;
+}
+
+.info2 p{
+    font-family: "Open Sans";
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #D7CFD1;
+    text-align: left;
+}
+
+
+
+
+/* ----------------------page 6---------------------- */
+.page6{
+    background-color: #231F11;
+    padding: 88px 0 100px;
+}
+
+.container6{
+    display: flex;
+    flex-direction: column;
+    width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 5px;
+}
+
+.container6 h1{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size: 66px;
+    font-weight: 600;
+    line-height: 73px;
+    text-transform: uppercase;
+    color: #81D9E8;
+    padding-bottom: 45px;
+}
+
+.boxes-grid{
+    display: flex;
+    /* grid-template-columns: repeat(3, 1fr); */
+    gap: 30px;
+    width: 100%;
+    padding: 20px 0;
+    min-height: 280px;
+}
+.g1,.g2,.g3{
+    background-color: #201B11;
+    align-content: center;
+    padding: 20px;
+    border-radius: 20px;
+    border-left: 3px solid #902A69;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    width: 395px;
+    text-wrap: wrap;
+}
+
+.boxes-grid p{
+    font-family: "Open Sans";
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.g1 h2, .g2 h2, .g3 h2{
+    font-family: "Koulen";
+    font-size: 24px;
+    line-height: normal;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-top: 33px;
+}
+
+.g1 h3, .g2 h3, .g3 h3{
+    font-family: "Open Sans";
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+    color: #81D9E8;
+}
+
+.container6 hr{
+    height: 1px;
+    border: none;
+    background-color: #333739;
+}
+
+/* -------------------------page 7-------------------- */
+.page7{
+    background-color: #2B2200;
+    padding: 88px 0 100px;
+}
+
+.page7container{
+    display: flex;
+    gap: 30px;
+    width: 1240px;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px 5px;
+}
+
+.container7{
+    width: 50%;
+    padding: 10px 5px;
+}
+
+.page7container .col2{
+    width: 40%;
+    margin: 0 0 0 60px;
+    justify-content: center;
+    align-items: inherit;
+}
+
+.container7 h1{
+    font-family: "Pathway Gothic One", sans-serif;
+    font-size: 66px;
+    font-weight: 600;
+    color: #81D9E8;
+    text-transform: uppercase;
+    line-height: 73px;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+}
+
+.container7 p{
+    line-height: 23px;
+    font-family: "Open Sans";
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.img7{
+    padding-top: 20px;
+}
+.img7 img{
+    /* padding-top: 20px; */
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+
+/* ----------------------------section 8------------------------- */
+
+
+
+.faq{
+    background-color: #231F11;
+    padding: 88px 0 100px;
+}
+
+.faq-section{
+    width: 80%;
+    margin: auto;
+    /* padding: 80px 0;
+    background-color: ; */
+}
+
+.faq-section h1{
+    text-align: center;
+    color: #7FE7FF;
+    font-size: 66px;
+    line-height: 73px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+
+details{
+    background-color: #A12674;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
+summary{
+    list-style: none;
+    padding: 15px 30px;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+
+details p{
+    color: white;
+    padding: 0 30px 25px;
+    font-size: 18px;
+    line-height: 1.7;
+    font-family: "Open Sans";
+    font-weight: 400;
+}
+
+
+
+
+/* -----------------------------footer-------------------------- */
+
+footer{
+    background-color: #12535E;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.img8{
+    text-align: center;
+    padding-bottom: 30px;
+    margin-top: 10px;
+}
+.img8 img{
+    width: 300px;
+    height: 174px;
+}
+
+.para8{
+    font-family: "Open Sans";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 25px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+
+
+
+
+/* -----------------------Responsive---------------------------- */
+
+/* LAPTOP VIEW  */
+
+
+
+
+
+/*  TABLET VIEW  */
+
+@media screen and (max-width: 1024px){
+
+    .columns{
+        /* flex-direction: column; */
+        padding: 80px 20px 23px;
+        gap: 40px;
+    }
+
+    
+
+
+    .col1,
+    .col2{
+        width: 100%;
+    }
+
+    .col1 h1{
+        font-size: 52px;
+        line-height: 60px;
+        text-align: left;
+    }
+
+    .col1 p{
+        text-align: left;
+    }
+
+    .col1 button{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .col2{
+        height: auto;
+    }
+
+    .box1{
+        /* flex-wrap: wrap; */
+        justify-content: center;
+    }
+
+    .b1,
+    .b2,
+    .b3{
+        /* width: 100%; */
+        max-width: 200px;
+        height: 160px;
+    }
+
+    .b1 p,
+    .b2 p,
+    .b3 p{
+        font-size: 24px;
+    } 
+
+    .box2{
+        width: 100%;
+        height: auto;
+        padding: 40px 25px;
+    }
+
+    .box2 .ip{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .container1{
+        width: 100%;
+        height: auto;
+        /* flex-direction: column; */
+        gap: 40px;
+    }
+
+    .c1{
+        width: 100%;
+    }
+
+    .c1 .ip{
+        width: 100%;
+    }
+
+    .c2 img{
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .container2{
+        width: 100%;
+        height: auto;
+        padding: 40px 25px;
+    }
+
+    .paras .ip{
+        width: 100%;
+        height: auto;
+    }
+
+    .textimage{
+        /* flex-direction: column-reverse; */
+        gap: 50px;
+    }
+
+    .text h2, .text p{
+    text-align: left;
+}
+
+    .text1,
+    .image1{
+        width: 100%;
+    }
+
+    .image1{
+        display: flex;
+        justify-content: center;
+    }
+
+    .image1 img{
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+
+    .page2 h2,
+    .innerpart2 h2,
+    .text h2{
+        font-size: 52px !important;
+        line-height: 60px !important;
+        padding-bottom: 20px;
+    }
+
+    .background img{
+    height: 140vh;
+
+
+    
+}
+/* --------------------new page--------------- */
+
+    .hash5{
+        flex-direction: column;
+        padding: 80px 30px;
+    }
+
+    .amanda{
+        width: 100%;
+        padding: 50px 40px;
+        max-width: 100%;
+    }
+
+    .info{
+        width: 100%;
+        padding: 0;
+    }
+
+    .name h2,
+    .info1 h2{
+        font-size: 52px;
+        line-height: 58px;
+        text-align: center;
+    }
+
+    .name h3{
+        text-align: center;
+    }
+
+    .info2{
+        padding: 24px;
+    }
+
+    /* ---------------- page 6 ---------------- */
+
+.container6{
+    width: 100%;
+    padding: 0 20px;
+}
+
+.container6 h1{
+    font-size: 52px;
+    line-height: 60px;
+    text-align: center;
+}
+
+.boxes-grid{
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.g1,
+.g2,
+.g3{
+    width: 100%;
+}
+
+
+/* ---------------- page 7 ---------------- */
+
+.page7container{
+    width: 100%;
+    padding: 20px;
+    gap: 40px;
+}
+
+.container7 h1{
+    font-size: 52px;
+    line-height: 60px;
+    /* text-align: left; */
+}
+
+
+.page7container .col2{
+    width: 100%;
+    margin: 0;
+    max-width: 400px;
+}
+
+
+/* ---------------- FAQ ---------------- */
+
+.faq-section{
+    width: 90%;
+}
+
+.faq-section h1{
+    font-size: 52px;
+    line-height: 60px;
+}
+
+summary{
+    font-size: 20px;
+}
+
+
+
+/* ---------------- footer ---------------- */
+
+.img8 img{
+    width: 220px;
+    height: auto;
+}
+
+
+
+
+
+
+}
+
+
+
+/*  MOBILE VIEW  */
+
+
+@media screen and (max-width: 767px){
+
+    .home{
+        min-height: auto;
+        padding-top: 0;
+    }
+
+    
+    .background img{
+        height: 100%;
+        object-position: center;
+    }
+
+    .header-text p{
+        font-size: 18px;
+        line-height: 28px;
+        padding: 15px;
+    }
+
+    .columns{
+        flex-direction: column;
+        padding: 50px 16px;
+        gap: 30px;
+    }
+
+    .col1 h1{
+        font-size: 38px;
+        line-height: 46px;
+        text-align: left;
+    }
+
+    .col1 p{
+        font-size: 16px;
+        line-height: 26px;
+        text-align: left;
+    }
+
+    .col1 button{
+        width: 100%;
+        padding: 18px;
+        font-size: 16px;
+    }
+
+    .col2{
+        padding: 25px 18px;
+        height: auto;
+    }
+
+    .col2 h3{
+        font-size: 30px;
+        line-height: 38px;
+        text-align: center;
+    }
+
+    .col2 p{
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .col2 button{
+        width: 100%;
+        padding: 18px;
+    }
+
+    .page2,
+    .page3,
+    .page4{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    }
+
+    .page2 h2,
+    .innerpart2 h2,
+    .text h2{
+        font-size: 36px !important;
+        line-height: 44px !important;
+    }
+
+    .page2 p,
+    .page3 p,
+    .text p{
+        line-height: 26px !important;
+    }
+
+
+    .text h2, .text p{
+    text-align: left;
+}
+
+    .box1{
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+
+    .b1,
+    .b2,
+    .b3{
+        width: 100%;
+        height: auto;
+    }
+
+    .b1 p,
+    .b2 p,
+    .b3 p{
+        font-size: 24px;
+    }
+
+    .box2{
+        padding: 30px 16px;
+        border-radius: 14px;
+    }
+
+    .box2 h2{
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .box2 .ip{
+        padding: 16px;
+    }
+
+    .container1{
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .c1 .ip{
+        padding: 16px;
+    }
+
+    .container2{
+        padding: 30px 16px;
+        border-radius: 14px;
+    }
+
+    .container2 h2{
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .paras .ip{
+        padding: 16px;
+    }
+
+    .container2 h3{
+        padding-left: 0;
+        padding-right: 0;
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .text{
+        padding-bottom: 50px;
+    }
+
+    .text1 h2{
+        font-size: 30px;
+        line-height: 38px;
+        padding-left: 0;
+    }
+
+    .text1 .ip{
+        padding-left: 0;
+    }
+
+    .image1 img{
+        border-radius: 16px;
+    }
+
+    hr{
+        margin-top: 20px;
+    }
+
+    .textimage{
+        flex-direction: column-reverse;
+    }
+
+    .hash5{
+    flex-direction: column;
+    }
+
+/* ---------------new page------------ */
+
+    .hash5{
+        gap: 25px;
+        padding: 60px 20px;
+    }
+
+    .amanda{
+        padding: 35px 20px;
+        border-radius: 18px;
+    }
+
+    .name h2,
+    .info1 h2{
+        font-size: 38px;
+        line-height: 44px;
+        letter-spacing: 0;
+    }
+
+    .name h3,
+    .info1 p,
+    .info2 p{
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .info2{
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    /* ---------------- page 6 ---------------- */
+
+.container6{
+    width: 100%;
+    padding: 0 16px;
+}
+
+.container6 h1{
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+}
+
+.boxes-grid{
+    /* grid-template-columns: 1fr; */
+    gap: 20px;
+}
+
+.g1,
+.g2,
+.g3{
+    width: 100%;
+    padding: 18px;
+    text-wrap: unset;
+    
+}
+
+.g1 h2,
+.g2 h2,
+.g3 h2{
+    font-size: 20px;
+    
+}
+
+.g1 p,
+.g2 p,
+.g3 p{
+    font-size: 16px;
+    line-height: 24px;
+    /* display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden; */
+
+}
+
+
+/* ---------------- page 7 ---------------- */
+
+.page7container{
+    flex-direction: column;
+    width: 100%;
+    padding: 0 16px;
+    gap: 40px;
+}
+
+.container7{
+    width: 100%;
+}
+
+.container7 h1{
+    font-size: 36px;
+    line-height: 44px;
+    text-align: left;
+}
+
+.container7 p{
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+}
+
+.page7container .col2{
+    width: 100%;
+    margin: 0;
+}
+/* .page7container .col2{
+    width: 50%;
+} */
+.page7container .col2 button{
+    padding: 5px 5px;
+}
+
+
+/* ---------------- FAQ ---------------- */
+
+.faq{
+    padding: 60px 0;
+}
+
+.faq-section{
+    width: 92%;
+}
+
+.faq-section h1{
+    font-size: 38px;
+    line-height: 44px;
+}
+
+summary{
+    font-size: 17px;
+    line-height: 25px;
+    padding: 18px 20px;
+}
+
+details p{
+    font-size: 15px;
+    padding: 0 20px 20px;
+}
+
+
+/* ---------------- footer ---------------- */
+
+footer{
+    padding: 60px 20px;
+}
+
+.img8 img{
+    width: 180px;
+    height: auto;
+}
+
+.para8 p{
+    font-size: 15px;
+    line-height: 24px;
+}
+
+
+
+}
+
+
+
+/* SMALL MOBILE VIEW  */
+
+
+@media screen and (max-width: 480px){
+    
+
+
+    
+    .col1 h1{
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .page2 h2,
+    .innerpart2 h2,
+    .text h2{
+        font-size: 28px !important;
+        line-height: 36px !important;
+        padding-bottom: 20px;
+    }
+
+    .c2 img{
+        margin-bottom: 20px;
+    }
+
+    .box2 h2,
+    .container2 h2,
+    .text1 h2{
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .b1 p,
+    .b2 p,
+    .b3 p{
+        font-size: 24px;
+    }
+
+    .col1 button,
+    .col2 button{
+        font-size: 15px;
+    }
+
+
+
+    .box1{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .b1,.b2,.b3{
+        max-width: 400px;
+        width: 100%;
+        height: 153px;
+    }
+
+    .container6 h1,
+.container7 h1,
+.faq-section h1{
+    font-size: 28px;
+    line-height: 36px;
+}
+
+summary{
+    font-size: 15px;
+}
+
+.g1,
+.g2,
+.g3{
+    border-radius: 16px;
+}
+
+.amanada-img img{
+    width: 100%;
+    height: auto;
+}
+
+.hash5{
+        gap: 25px;
+        padding: 90px 20px;
+    }
+}
+
+
+
